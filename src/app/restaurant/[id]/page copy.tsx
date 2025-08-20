@@ -1,6 +1,6 @@
 // 서버 컴포넌트 버전
 import Link from "next/link";
-import type { restaurant } from "@/type/restaurant";
+import type { restaurant } from "@/types/restaurant";
 import { supabase } from "@/lib/supabase/client";
 
 

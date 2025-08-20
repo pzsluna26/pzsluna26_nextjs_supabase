@@ -10,26 +10,12 @@ import Link from 'next/link'
 // useNavigate => useRouter(주의: next/navigation 사용)
 import { useRouter } from 'next/navigation';
 
-// // 로그인 => 경로변경 @
-// import { useAtom } from 'jotai' 
-// import {isLogin} from "@/atoms/IsLoginAtom"
-
 
 export default function Nav() {
   
-//   const [login, setLogin] = useAtom(isLogin);
 
-//   // useRouter
-//   const router = useRouter();
-
-//   const handleLogout = () => {
-//     setLogin(false);
-//     localStorage.removeItem("id");
-//     // useRouter
-//     router.push("/Home");
-//   }
   return (
-     <header className="w-full min-h-20 flex justify-between items-center bg-blue-200 ">
+     <header className="w-full min-h-20 flex justify-between items-center bg-blue-200 fixed top-0">
           <div className="flex ml-10">
             {/* 이미지태그는 src, width, height, alt 속성을 반드시 가짐 */}
             <Image src="/img/react.svg" width={40} height={40} alt='react' className='mr-2'/> 

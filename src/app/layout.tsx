@@ -27,9 +27,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-        <div className="w-full xl:w-4/5 h-screen bg-white mx-auto flex flex-col justify-center items-center">
+        <div className="w-full bg-white flex flex-col justify-center items-center">
            <Nav/>
-           <main className="mt-10 w-full flex flex-col justify-start items-center overflow-y-auto flex-grow mb-8">
+           <main className="pb-20 mt-10 w-full h-9/10 flex flex-col justify-center items-center overflow-y-scroll flex-grow mb-8">
               {children}
            </main>
            <Footer/>
